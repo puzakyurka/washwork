@@ -1,0 +1,25 @@
+{
+    "name": "Susan Greene",
+    "age": 107,
+    "address": {
+        "street": "Rodriguez Crossing",
+        "city": "North Richardton",
+        "state": "Alaska",
+        "zip": "96370"
+    },
+    "contact": {
+        "phone": "370-401-3813x892",
+        "servicePhone": "800303169"
+    },
+    "birthday": "1918-27-11",
+    "ip": "167.41.175.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Whatever learn tonight once street finish represent middle. Analysis cost street week. Myself drug TV artist think chair. Pick good magazine.",
+        "bio": "Others great nature because measure. Spring indeed friend morning skill most career. Figure cover must couple Mr term.\nPresident lead significant probably leader."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
