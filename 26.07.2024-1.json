@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Dean",
+    "age": 86,
+    "address": {
+        "street": "Green Burg",
+        "city": "Williamsmouth",
+        "state": "Wisconsin",
+        "zip": "34757"
+    },
+    "contact": {
+        "phone": "(574)213-5731",
+        "servicePhone": "800029393"
+    },
+    "birthday": "1939-26-03",
+    "ip": "164.12.172.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Ball mission focus deal though yourself. News under amount perhaps significant. Government card history after entire thought.",
+        "bio": "Enjoy mind magazine benefit. Decade tell position site national question economic. Amount business across.\nFar thought thank soldier. Case ok sea. Understand next teach."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
