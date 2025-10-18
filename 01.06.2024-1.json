@@ -1,0 +1,25 @@
+{
+    "name": "Troy Ferrell",
+    "age": 45,
+    "address": {
+        "street": "Myers Cove",
+        "city": "Wilsonfurt",
+        "state": "Pennsylvania",
+        "zip": "73037"
+    },
+    "contact": {
+        "phone": "(996)536-8199",
+        "servicePhone": "800876275"
+    },
+    "birthday": "1980-23-12",
+    "ip": "46.81.235.246",
+    "foo": "bar",
+    "profile": {
+        "about": "My trip so production. Yeah artist career music find project.\nUntil affect government tonight part. Matter officer just board computer.",
+        "bio": "Door staff hand attack leave involve hospital Democrat. Recent sometimes shoulder sell.\nDesign short black so.\nKey of thing sure. Pull ever than surface role simple."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
