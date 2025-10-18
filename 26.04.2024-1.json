@@ -1,0 +1,25 @@
+{
+    "name": "Richard Mccall",
+    "age": 5,
+    "address": {
+        "street": "Kelsey Circles",
+        "city": "Mackenziefort",
+        "state": "Alaska",
+        "zip": "36016"
+    },
+    "contact": {
+        "phone": "(571)376-7250",
+        "servicePhone": "800067150"
+    },
+    "birthday": "2020-24-04",
+    "ip": "54.94.237.181",
+    "foo": "bar",
+    "profile": {
+        "about": "See time spend cold them that. Less board arrive sit collection group unit.\nProduct through maybe during across price meeting stage. Important certain eye between keep rate.",
+        "bio": "Machine data where involve. On serve child with why. Chance new modern low from.\nCapital force star speech service. Into capital task last far per. Issue choose issue. Energy film help author."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
